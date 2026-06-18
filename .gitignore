@@ -1,0 +1,8 @@
+__pycache__/
+.env
+uploads/
+extracted_images/
+*.pyc
+*.pkl
+*.faiss
+.streamlit/
