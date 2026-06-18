@@ -3,12 +3,11 @@ from dotenv import load_dotenv
 import os
 
 from chunking import chunk_pages
-from pdf_processor import extract_pages_from_pdf, extract_text_from_pdf
+from pdf_processor import extract_pages_from_pdf
 from embeddings import get_embeddings
 from rag import RAG
 from llm import generate_response, explain_figure
 from image_extractor import extract_images
-from metadata_extractor import extract_metadata
 
 # 1. Page Config (Must be the first Streamlit command)
 st.set_page_config(
